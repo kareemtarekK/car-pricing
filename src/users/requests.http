@@ -1,0 +1,29 @@
+##### create user
+POST http://localhost:3000/auth
+content-type: application/json
+
+{
+    "email": "1@a.com",
+    "password": "123456789"
+}
+
+
+##### find all users with email
+GET http://localhost:3000/auth?email=1@a.com
+
+
+#####  find user
+GET http://localhost:3000/auth/1
+
+
+##### update user
+PATCH http://localhost:3000/auth/2
+content-type: application/json
+
+{
+    "email": "bbbbbbbbbbbb@a.com",
+    "password": "123456"
+}
+
+##### delete user
+DELETE  http://localhost:3000/auth/2

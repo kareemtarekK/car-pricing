@@ -7,6 +7,36 @@ content-type: application/json
     "password": "123456789"
 }
 
+##### test set color
+POST http://localhost:3000/auth/colors/red
+# content-type: application/json
+
+##### test get color
+GET http://localhost:3000/auth/colors
+
+##### whoami
+GET http://localhost:3000/auth/whoami
+
+##### signup
+POST http://localhost:3000/auth/signup
+content-type: application/json
+
+{
+    "email": "5@df.com",
+    "password": "12345"
+}
+
+##### logout
+GET http://localhost:3000/auth/logout
+
+##### signin
+POST http://localhost:3000/auth/signin
+content-type: application/json
+
+{
+    "email": "5@df.com",
+    "password": "12345"
+}
 
 ##### find all users with email
 GET http://localhost:3000/auth?email=1@a.com
